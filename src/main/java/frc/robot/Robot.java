@@ -16,13 +16,13 @@ public class Robot extends TimedRobot {
 
   public Robot() {
     m_robotContainer = new RobotContainer();
-    
+
   }
 
   @Override
   public void robotPeriodic() {
     CommandScheduler.getInstance().run();
-    
+
   }
 
   @Override
@@ -44,7 +44,7 @@ public class Robot extends TimedRobot {
     if (m_autonomousCommand != null) {
       CommandScheduler.getInstance().schedule(m_autonomousCommand);
     }
-    
+
   }
 
   @Override
@@ -60,7 +60,7 @@ public class Robot extends TimedRobot {
     if (m_autonomousCommand != null) {
       m_autonomousCommand.cancel();
     }
-    
+
   }
 
   @Override

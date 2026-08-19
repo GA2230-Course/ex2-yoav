@@ -17,11 +17,10 @@ public class IntakeAndShoot extends Command {
         this.shooterSubsystem = shooterSubsystem;
         this.intakeTime = intakeTime;
         this.shootTime = shootTime;
-        
-        // Declare that this command uses BOTH subsystems
+
         addRequirements(intakeSubsystem, shooterSubsystem);
     }
-    
+
     @Override
     public void initialize() {
         timer = new Timer();
@@ -35,7 +34,7 @@ public class IntakeAndShoot extends Command {
             shooterSubsystem.shoot();
         }
     }
-    
+
     @Override
     public boolean isFinished() {
         return timer.hasElapsed(intakeTime + shootTime);
