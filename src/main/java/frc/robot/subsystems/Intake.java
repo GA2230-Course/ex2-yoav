@@ -11,7 +11,7 @@ public class Intake extends SubsystemBase {
 
     @Override
     public void periodic() {
-        System.out.println("Intake is open: " + isOpen);
+        
     }
 
     public void open() {
